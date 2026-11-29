@@ -4,20 +4,14 @@
       "url": "https://chanpro-gather.vercel.app/api/health?token=minato126"
     },
     "stats": {
-      "total_checks": 1336,
-      "success_checks": 1333,
+      "total_checks": 1337,
+      "success_checks": 1334,
       "failed_checks": 3,
-      "avg_response_time_ms": 1264.06,
+      "avg_response_time_ms": 1264.32,
       "last_status": "UP",
-      "last_checked": "2026-11-28T23:30:40.323922+00:00"
+      "last_checked": "2026-11-29T00:00:48.159916+00:00"
     },
     "history": [
-      {
-        "timestamp": "2026-11-26T22:00:46.334614+00:00",
-        "status_code": 200,
-        "response_time_ms": 1465.92,
-        "is_up": true
-      },
       {
         "timestamp": "2026-11-26T22:30:36.203565+00:00",
         "status_code": 200,
@@ -610,6 +604,12 @@
         "timestamp": "2026-11-28T23:30:40.323922+00:00",
         "status_code": 200,
         "response_time_ms": 1565.07,
+        "is_up": true
+      },
+      {
+        "timestamp": "2026-11-29T00:00:48.159916+00:00",
+        "status_code": 200,
+        "response_time_ms": 1606.09,
         "is_up": true
       }
     ]
